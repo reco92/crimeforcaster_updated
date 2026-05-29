@@ -1,0 +1,21 @@
+.claude
+
+# PyCharm
+.idea/
+celerybeat.pid
+
+# VSCode
+.vscode
+
+# Pyenv & venv
+.python-version
+.venv/
+
+.DS_Store
+
+Code/CrimeForecaster/data/model/
+
+Code/new_chicago/data/
+
+
+
